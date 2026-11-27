@@ -1,6 +1,6 @@
 cask "paneshot" do
-  version "2.7.1"
-  sha256 "73815cc0d5fbe57dfb61cebb73b71039bd3433dfe21a88216f404966ebf5557c"
+  version "2.7.2"
+  sha256 "358c469b15ff61d95969067be456f6a3e4c774bcccdcc1af6faf85332ed27b19"
 
   url "https://download.paneshot.com/Paneshot-#{version}.dmg"
   name "Paneshot"
